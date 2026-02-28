@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonsuz Anılarımız | Bizim Hikayemiz</title>
+    <meta name="description" content="Birlikte biriktirdiğimiz en güzel anılar. Özel fotoğraf ve video albümümüz.">
+    <meta name="theme-color" content="#EFEBE7">
+    <meta property="og:title" content="Sonsuz Anılarımız ❤️">
+    <meta property="og:description" content="Birlikte yazılan en güzel hikaye...">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Temayı Değiştir">🌙 Karanlık Mod</button>
+
+    <article class="album-book">
+        <header class="album-cover">
+            <h1>Sonsuz Anılarımız</h1>
+            <p class="subtitle">Birlikte yazılan en güzel hikaye...</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
+
+        <main class="album-pages">
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <video preload="metadata" muted loop>
+                        <source src="medya/video1.mp4" type="video/mp4">
+                    </video>
+                    <div class="play-overlay">▶</div>
+                </div>
+                <figcaption class="photo-caption">Senin için hazırlarken... ❤️</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <video preload="metadata" muted loop>
+                        <source src="medya/video2.mp4" type="video/mp4">
+                    </video>
+                    <div class="play-overlay">▶</div>
+                </div>
+                <figcaption class="photo-caption">İyi ki varsın, iyi ki biziz...</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto1.jpeg" alt="Sahilde el ele yürürken çekildiğimiz anı" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">İlk bakış, ilk heyecan...</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto2.jpeg" alt="Gülümseyerek kameraya baktığımız fotoğraf" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">Birlikte çok güzelsiniz dedikleri o an</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto3.jpeg" alt="Doğa yürüyüşündeki eğlenceli anımız" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">Gülüşlerimizin birbirine karıştığı gün</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto4.jpeg" alt="En sevdiğimiz kafedeki hatıra" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">En sevdiğimiz yer, en sevdiğim insanın hediyesiyle</figcaption>
+            </figure>
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto5.jpeg" alt="Mavi battaniyeli güzel anı" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">Zamanın durduğu o an...</figcaption>
+            </figure>
+
+            <figure class="photo-frame">
+                <div class="media-wrapper">
+                    <img src="medya/foto6.jpeg" alt="Motordaki havalı pozumuz" loading="lazy">
+                </div>
+                <figcaption class="photo-caption">Sonsuza dek sürecek bir hikaye</figcaption>
+            </figure>
+        </main>
+    </article>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+        <span class="close-btn" aria-label="Kapat">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Büyütülmüş Görsel" style="display: none;">
+        <video class="lightbox-content" id="lightbox-video" controls style="display: none;"></video>
+    </div>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="medya/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-btn" class="music-btn" aria-label="Müziği Durdur/Başlat">
+        🎵 Müziği Aç
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
